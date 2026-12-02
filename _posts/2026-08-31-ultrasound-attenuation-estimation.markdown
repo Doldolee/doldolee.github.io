@@ -7,6 +7,5 @@ categories: Research
 author: "Y. Lim"
 authors: "<strong>Y. Lim</strong>, H. Liu"
 venue: "<u>IEEE International Ultrasonics Symposium</u>"
-status: accepted
 arxiv: https://ieeexplore.ieee.org/document/11774351
 ---
