@@ -5,7 +5,7 @@ date:   2025-06-15 22:21:59 +00:00
 image: /images/stm.png
 categories: Research
 author: "Y. Lim"
-authors: "E. Kim, <strong>Y. Lim</strong>"
+authors: "E. Kim, <strong>Y. Lim</strong><sup title='Corresponding author'>*</sup>"
 venue: "<u>Scientific Reports</u>"
 arxiv: https://www.nature.com/articles/s41598-025-17517-w
 ---
